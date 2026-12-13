@@ -1,26 +1,26 @@
-# Do Notebook à Produção — Serviço de Detecção de Anomalia Industrial
+# From Notebook to Production — Industrial Anomaly Detection Service
 
-Serviço end-to-end para detecção de anomalias em séries temporais de pressão industrial, estruturado para levar modelos exploratórios de notebooks para produção com rastreabilidade, baixa latência e deploy automatizado.
+End-to-end anomaly detection service for industrial pressure time-series data, designed to take exploratory notebook models into production with experiment traceability, low-latency inference, and automated deployment.
 
-## Arquitetura e Stack
+## Architecture and Stack
 
-- **Armazenamento e Consulta Analítica:** DuckDB para leitura rápida e preparação de dados de sensores.
-- **Rastreamento de Experimentos:** MLflow para versionamento de parâmetros, métricas e artefatos de treino.
-- **Inferência Otimizada:** ONNX / ONNX Runtime para portabilidade e inferência eficiente do modelo.
-- **API de Produção:** FastAPI expondo endpoints de predição e verificação de saúde do serviço.
-- **Empacotamento:** Docker para padronização do ambiente de execução.
-- **CI/CD:** GitHub Actions para testes automatizados, validação e pipeline de entrega.
-- **Demonstração Interativa:** Gradio em Hugging Face ZeroGPU Space para interface web de demonstração.
+- **Analytical Storage & Querying:** DuckDB for fast ingestion and SQL-based sensor feature preparation.
+- **Experiment Tracking:** MLflow for versioning parameters, metrics, and training artifacts.
+- **Optimized Inference:** ONNX / ONNX Runtime for portable, efficient model serving.
+- **Production API:** FastAPI exposing prediction and health-check endpoints.
+- **Containerization:** Docker for a reproducible runtime environment.
+- **CI/CD:** GitHub Actions for automated testing, validation, and delivery workflows.
+- **Interactive Demo:** Gradio hosted on a Hugging Face ZeroGPU Space for live web inference.
 
-## Estrutura do Projeto
+## Project Structure
 
 ```text
 industrial-anomaly-detection-service/
-├── notebooks/       # Notebooks de exploração e prototipagem
+├── notebooks/       # Exploratory and prototyping notebooks
 ├── .gitignore
 └── README.md
 ```
 
-## Dados
+## Data
 
-Nenhum dado operacional ou de planta industrial é armazenado neste repositório.
+No proprietary operational or plant data is stored in this repository.
