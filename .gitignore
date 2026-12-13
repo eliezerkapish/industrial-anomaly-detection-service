@@ -1,0 +1,47 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Packaging / build
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Testing / tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment variables & secrets
+.env
+.env.*
+
+# MLflow & local artifacts
+mlruns/
+mlartifacts/
+
+# Local data files (keep plant/sensor data out of git)
+*.csv
+*.parquet
+*.duckdb
+*.duckdb.wal
+data/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
